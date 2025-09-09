@@ -1,0 +1,72 @@
+<html>
+<div class="containergrid">
+
+<div class="box box1">box 1</div>
+<div class="box box2">box 2</div>
+<div class="box box3">box 3</div>
+<div class="box box4">box 4</div>
+<div class="box box5">box 5</div>
+<div class="box box6">box 6</div>
+
+</div>
+<style>
+.containergrid{
+display: grid;
+color: rgb(7, 59, 98);
+background-color: rgb(195, 106, 106);
+grid-template-columns: 1fr 1fr 2fr;
+grid-template-rows: 1fr 1fr 1fr;
+grid-template-areas: "box1 box2 box3"
+                     "box1 box4 box5"
+                     "box6 box4 box5";
+                    
+
+
+}
+
+
+.box{
+    display: grid;
+    color: rgb(14, 57, 57);
+    background-color: bisque;
+    height: auto;
+    width: auto; 
+   border-width: 5px;
+   border: 2px dotted rgb(252, 32, 124);
+    
+
+}
+.box1{
+    grid-area: box1;
+}
+.box2{
+    grid-area: box2;
+
+}
+.box3{
+    grid-area:box3;
+
+}
+.box4{
+    grid-area: box4;
+}
+.box5{
+    grid-area: box5
+}
+.box6{
+    grid-area: box6
+}
+
+
+</style>
+
+
+
+
+
+
+
+
+
+
+</html>

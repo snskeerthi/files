@@ -1,0 +1,36 @@
+nav{
+    background-color: whitesmoke
+    ;
+    color: aliceblue;
+}
+h1{
+    font-size: xx-large;
+    text-align: center;
+    background-color:white;
+}
+body{
+    color:black;
+    background-color: rgb(164, 78, 143);
+    background-size: contain;
+   background-image: url("books3.jpg")
+    
+}
+h2{
+    color: rgb(224, 11, 114);
+    font-size: x-large;
+    font-family: cursive;
+    text-align: center;
+    border: solid 3px rgb(254, 93, 147);
+    margin:10px;
+    
+}
+h3{
+    color: white;
+}
+
+*{
+    font-size: large;}
+    p{
+        font-family: cursive;
+        
+    }
